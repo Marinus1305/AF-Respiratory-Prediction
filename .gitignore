@@ -1,0 +1,14 @@
+data/
+results/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.csv
+*.csv.gz
+*.parquet
+*.npz
+*.pt
+*.joblib
+.env
+*.log
