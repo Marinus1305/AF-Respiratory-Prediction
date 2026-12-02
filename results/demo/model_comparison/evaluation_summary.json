@@ -1,0 +1,11 @@
+{
+    "mode": "demo",
+    "synthetic_data": true,
+    "models_compared": 6,
+    "test_patients": 450,
+    "af_patients": 94,
+    "non_af_patients": 356,
+    "positive_events": 64,
+    "figures_generated": 16,
+    "common_test_population": true
+}

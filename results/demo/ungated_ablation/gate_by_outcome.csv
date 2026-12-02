@@ -1,0 +1,5 @@
+af_group,actual_outcome,count,mean,median,std
+AF,0,81,1.0,1.0,0.0
+AF,1,13,1.0,1.0,0.0
+Non-AF,0,305,1.0,1.0,0.0
+Non-AF,1,51,1.0,1.0,0.0

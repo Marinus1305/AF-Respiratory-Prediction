@@ -1,0 +1,13 @@
+{
+    "mode": "demo",
+    "synthetic_data": true,
+    "models_analyzed": 2,
+    "test_patients": 450,
+    "af_patients": 94,
+    "non_af_patients": 356,
+    "shap_method": "Exact TreeSHAP",
+    "shap_output_scale": "log_odds",
+    "additivity_verified": true,
+    "prediction_consistency_verified": true,
+    "figures_generated": 16
+}

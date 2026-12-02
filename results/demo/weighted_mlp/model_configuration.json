@@ -1,0 +1,28 @@
+{
+    "model": "Weighted MLP",
+    "mode": "demo",
+    "synthetic_data": true,
+    "random_seed": 42,
+    "input_features": 46,
+    "hidden_layers": [
+        64,
+        32
+    ],
+    "dropout": 0.2,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "early_stopping_patience": 15,
+    "best_epoch": 4,
+    "best_validation_loss": 0.3978219515747494,
+    "target_sensitivity": 0.8,
+    "selected_threshold": 0.1167149767279625,
+    "validation_sensitivity": 0.8,
+    "sample_weighting": "inverse_af_frequency",
+    "af_sample_weight": 2.3863636363636362,
+    "non_af_sample_weight": 0.6325301204819277,
+    "af_training_patients": 440,
+    "non_af_training_patients": 1660,
+    "research_results_allowed": false
+}

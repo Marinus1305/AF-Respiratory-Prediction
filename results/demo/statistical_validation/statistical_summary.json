@@ -1,0 +1,18 @@
+{
+    "mode": "demo",
+    "synthetic_data": true,
+    "models": 6,
+    "bootstrap_iterations": 1000,
+    "confidence_level": 0.95,
+    "confidence_interval_method": "Percentile paired patient bootstrap",
+    "test_patients": 450,
+    "af_patients": 94,
+    "metrics_per_group": 12,
+    "confidence_intervals_generated": 216,
+    "undefined_confidence_intervals": 0,
+    "paired_comparisons": 216,
+    "figures_generated": 11,
+    "random_seed": 42,
+    "multiplicity_adjustment": "none",
+    "thresholds_fixed": true
+}

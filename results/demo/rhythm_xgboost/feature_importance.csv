@@ -1,0 +1,61 @@
+feature,importance,feature_group
+rr_mean,0.05273138,Other Clinical Features
+spo2_mean,0.046089057,Other Clinical Features
+lactate_max,0.03271521,Other Clinical Features
+af_burden,0.031353157,Rhythm Context
+sf_ratio_min,0.027348956,Other Clinical Features
+hr_mean,0.026796255,Standard HR
+hr_iqr,0.02673956,Robust HR
+gender_F,0.025929527,Other Clinical Features
+age,0.02572759,Other Clinical Features
+potassium_max,0.024951646,Other Clinical Features
+historical_diagnoses_available,0.024501823,Other Clinical Features
+admission_type_EMERGENCY,0.024438148,Other Clinical Features
+oxygen_support_max,0.024242736,Other Clinical Features
+weight_kg,0.024156155,Other Clinical Features
+ph_min,0.023334034,Other Clinical Features
+bicarbonate_min,0.023059212,Other Clinical Features
+sbp_min,0.022723123,Other Clinical Features
+hr_min,0.022683918,Standard HR
+wbc_max,0.022631517,Other Clinical Features
+map_mean,0.02253529,Other Clinical Features
+rr_sd,0.022403283,Other Clinical Features
+gcs_motor_min,0.022104723,Other Clinical Features
+platelets_min,0.021998256,Other Clinical Features
+hr_change_from_baseline,0.021157034,Robust HR
+bun_max,0.021075694,Other Clinical Features
+shock_index_max,0.021062184,Standard HR
+hr_first4h_median,0.020791598,Robust HR
+rr_max,0.020628458,Other Clinical Features
+potassium_min,0.020307608,Other Clinical Features
+po2_min,0.020278396,Other Clinical Features
+hr_median,0.019900087,Robust HR
+spo2_min,0.01970632,Other Clinical Features
+pco2_max,0.01890079,Other Clinical Features
+history_copd,0.017711613,Other Clinical Features
+hr_max,0.016780356,Standard HR
+history_cad,0.016660089,Other Clinical Features
+digoxin_used,0.016340498,Rhythm Context
+gcs_total_min,0.015238829,Other Clinical Features
+hr_sd,0.014779749,Standard HR
+creatinine_max,0.014575098,Other Clinical Features
+hemoglobin_min,0.014369277,Other Clinical Features
+fio2_max,0.013688161,Other Clinical Features
+hr_fraction_above_110,0.012877226,Robust HR
+admission_type_ELECTIVE,0.01100942,Other Clinical Features
+sbp_mean,0.010966888,Other Clinical Features
+surgical_icu,0.0,Other Clinical Features
+gender_M,0.0,Other Clinical Features
+history_ckd,0.0,Other Clinical Features
+vasopressor_used,0.0,Other Clinical Features
+history_heart_failure,0.0,Other Clinical Features
+history_diabetes,0.0,Other Clinical Features
+history_hypertension,0.0,Other Clinical Features
+af_status,0.0,Rhythm Context
+admission_type_URGENT,0.0,Other Clinical Features
+af_without_known_history,0.0,Rhythm Context
+known_af,0.0,Rhythm Context
+amiodarone_used,0.0,Rhythm Context
+metoprolol_used,0.0,Rhythm Context
+diltiazem_used,0.0,Rhythm Context
+esmolol_used,0.0,Rhythm Context

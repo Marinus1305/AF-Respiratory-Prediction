@@ -1,0 +1,19 @@
+model,group,feature_group,total_abs_shap,mean_abs_shap,feature_count
+Baseline XGBoost,Overall,Other Clinical,0.7782174,0.018980911,41
+Baseline XGBoost,Overall,Standard HR,0.05521045,0.01104209,5
+Baseline XGBoost,AF,Other Clinical,0.80454254,0.019622989,41
+Baseline XGBoost,AF,Standard HR,0.053238764,0.010647753,5
+Baseline XGBoost,Non-AF,Other Clinical,0.77126646,0.018811377,41
+Baseline XGBoost,Non-AF,Standard HR,0.055731054,0.011146211,5
+Rhythm-Aware XGBoost,Overall,Other Clinical,0.9050883,0.022075325,41
+Rhythm-Aware XGBoost,Overall,Rhythm Context,0.0031435178,0.00034927976,9
+Rhythm-Aware XGBoost,Overall,Robust HR,0.09554793,0.019109586,5
+Rhythm-Aware XGBoost,Overall,Standard HR,0.056061715,0.011212343,5
+Rhythm-Aware XGBoost,AF,Other Clinical,0.9202557,0.022445261,41
+Rhythm-Aware XGBoost,AF,Rhythm Context,0.0052713333,0.0005857037,9
+Rhythm-Aware XGBoost,AF,Robust HR,0.09836737,0.019673474,5
+Rhythm-Aware XGBoost,AF,Standard HR,0.054152623,0.010830524,5
+Rhythm-Aware XGBoost,Non-AF,Other Clinical,0.9010835,0.021977646,41
+Rhythm-Aware XGBoost,Non-AF,Rhythm Context,0.0025816793,0.00028685326,9
+Rhythm-Aware XGBoost,Non-AF,Robust HR,0.094803445,0.018960688,5
+Rhythm-Aware XGBoost,Non-AF,Standard HR,0.056565817,0.011313164,5
